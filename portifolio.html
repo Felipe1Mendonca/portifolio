@@ -1,107 +1,253 @@
-<!-- Atualização 1 + Atualização 2 integradas -->
-<style>
-  :root {
-    --bg: #000000;
-    --surface: #0d0d0d;
-    --border: #262626;
-    --text: #f5f5f5;
-    --muted: #aaaaaa;
-  }
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Felipe Mendonça Cavalcanti — Portfólio</title>
+  <style>
+    :root {
+      --bg: #000000;
+      --surface: #0d0d0d;
+      --border: #262626;
+      --text: #f5f5f5;
+      --muted: #aaaaaa;
+    }
 
-  html {
-    scroll-behavior: smooth;
-  }
+    * {
+      box-sizing: border-box;
+    }
 
-  header {
-    position: sticky;
-    top: 0;
-    z-index: 10;
-    background-color: rgba(0, 0, 0, 0.92);
-    border-bottom: 1px solid var(--border);
-  }
+    html {
+      scroll-behavior: smooth;
+    }
 
-  .nav-container {
-    max-width: 860px;
-    margin: 0 auto;
-    padding: 14px 20px;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 16px;
-    flex-wrap: wrap;
-  }
+    body {
+      margin: 0;
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.6;
+    }
 
-  nav a {
-    color: var(--text);
-    text-decoration: none;
-    font-size: 0.9rem;
-    padding: 7px 14px;
-    border: 1px solid var(--border);
-    border-radius: 6px;
-    background-color: var(--surface);
-  }
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      background-color: rgba(0, 0, 0, 0.92);
+      border-bottom: 1px solid var(--border);
+    }
 
-  .about-grid {
-    display: grid;
-    grid-template-columns: 230px 1fr;
-    gap: 24px;
-    align-items: start;
-    margin-top: 20px;
-  }
+    .nav-container {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 14px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
 
-  .portrait-box {
-    border: 1px solid var(--border);
-    border-radius: 10px;
-    overflow: hidden;
-    background-color: var(--surface);
-  }
+    nav {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
 
-  .portrait-box img {
-    display: block;
-    width: 100%;
-    height: 270px;
-    object-fit: cover;
-    object-position: center top;
-    filter: contrast(1.04) brightness(0.96);
-  }
-</style>
+    nav a {
+      color: var(--text);
+      text-decoration: none;
+      font-size: 0.9rem;
+      padding: 7px 14px;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      background-color: var(--surface);
+    }
 
-<header>
-  <div class="nav-container">
-    <a href="#inicio" style="font-weight: bold; color: #f5f5f5; text-decoration: none;">Felipe Mendonça Cavalcanti</a>
-    <nav aria-label="Navegação principal">
-      <a href="#inicio">Início</a>
-      <a href="#projetos">Projetos</a>
-      <a href="#certificados">Certificados</a>
-    </nav>
-  </div>
-</header>
+    nav a:hover {
+      border-color: #555555;
+    }
 
-<section id="inicio">
-  <h1>Felipe Mendonça Cavalcanti</h1>
-  <p style="color: var(--muted); font-size: 0.92rem;">Estudante de Tecnologia</p>
+    main {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 36px 20px 64px;
+    }
 
-  <div class="about-grid">
-    <div class="portrait-box">
-      <img
-        src="Retrato Profissional de Terno e Gravata_2.png"
-        alt="Retrato de Felipe Mendonça Cavalcanti de terno escuro e gravata"
-      >
+    section {
+      margin-bottom: 48px;
+      scroll-margin-top: 76px;
+    }
+
+    h1 {
+      margin: 0 0 6px;
+      font-size: 2rem;
+    }
+
+    h2 {
+      margin: 0 0 16px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--border);
+      font-size: 1.35rem;
+    }
+
+    h3 {
+      margin: 18px 0 8px;
+      font-size: 1.08rem;
+    }
+
+    .meta {
+      color: var(--muted);
+      font-size: 0.92rem;
+      margin: 0 0 12px;
+    }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: 230px 1fr;
+      gap: 24px;
+      align-items: start;
+      margin-top: 20px;
+    }
+
+    .portrait-box {
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      overflow: hidden;
+      background-color: var(--surface);
+    }
+
+    .portrait-box img {
+      display: block;
+      width: 100%;
+      height: 270px;
+      object-fit: cover;
+      object-position: center top;
+      filter: contrast(1.04) brightness(0.96);
+    }
+
+    ol {
+      padding-left: 22px;
+      margin: 0;
+    }
+
+    ol li {
+      margin-bottom: 6px;
+    }
+
+    .card {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 18px;
+      margin-bottom: 16px;
+    }
+
+    .card h3 {
+      margin-top: 0;
+    }
+
+    .card p {
+      margin: 0;
+    }
+
+    @media (max-width: 640px) {
+      .about-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .portrait-box img {
+        height: 320px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="nav-container">
+      <a href="#inicio" style="font-weight: bold; color: #f5f5f5; text-decoration: none;">Felipe Mendonça Cavalcanti</a>
+      <nav aria-label="Navegação principal">
+        <a href="#inicio">Início</a>
+        <a href="#projetos">Projetos</a>
+        <a href="#certificados">Certificados</a>
+      </nav>
     </div>
+  </header>
 
-    <div>
-      <h2>Sobre mim</h2>
-      <p>
-        Sou estudante de tecnologia com interesse em construir soluções práticas, seguras e bem estruturadas. Gosto de explorar desde sistemas embarcados e jogos até arquitetura de dados, segurança da informação e nuvem.
-      </p>
+  <main>
+    <section id="inicio">
+      <h1>Felipe Mendonça Cavalcanti</h1>
+      <p class="meta">Estudante de Tecnologia</p>
 
-      <h3>Interesses</h3>
-      <ol>
-        <li>Desenvolvimento de jogos</li>
-        <li>Estrutura de banco de dados</li>
-        <li>Cybersegurança</li>
-        <li>Computação em nuvem</li>
-      </ol>
-    </div>
-  </div>
-</section>
+      <div class="about-grid">
+        <div class="portrait-box">
+          <img
+            src="Retrato Profissional de Terno e Gravata.png"
+            alt="Retrato de Felipe Mendonça Cavalcanti de terno escuro e gravata"
+          >
+        </div>
+
+        <div>
+          <h2>Sobre mim</h2>
+          <p>
+            Sou estudante de tecnologia com interesse em construir soluções práticas, seguras e bem estruturadas. Gosto de explorar desde sistemas embarcados e jogos até arquitetura de dados, segurança da informação e nuvem.
+          </p>
+
+          <h3>Interesses</h3>
+          <ol>
+            <li>Desenvolvimento de jogos</li>
+            <li>Estrutura de banco de dados</li>
+            <li>Cybersegurança</li>
+            <li>Computação em nuvem</li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- Parte 3: Seção de Projetos -->
+    <section id="projetos">
+      <h2>Projetos</h2>
+
+      <div class="card">
+        <h3>Monitoramento de Poluição Hídrica — Rio Capibaribe</h3>
+        <p>
+          Projeto em grupo voltado à poluição hídrica em Recife, com foco no Rio Capibaribe. Desenvolvemos uma solução com Arduino para criar uma espécie de totem que avalia o nível de sujeira da água usando sensores de pH, turbidez e oxigenação (entre outros), indicando se a água está apta para uso e onde está o foco de poluição.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Shift in the Depths</h3>
+        <p>
+          Jogo desenvolvido em Bitsy ambientado em cavernas subterrâneas, com exploração entre salas, coleta de itens, diálogos, trilha sonora própria e confronto contra um dragão nas profundezas.
+        </p>
+      </div>
+    </section>
+
+    <section id="certificados">
+      <h2>Certificados</h2>
+
+      <div class="card">
+        <h3>CISSA Connect: Riscos e boas práticas de segurança em IA</h3>
+        <p class="meta">CISSA / CESAR School • 17 de novembro de 2026 • Carga horária: 2h • Código: CERT-9362C212</p>
+      </div>
+
+      <div class="card">
+        <h3>JavaScript Essentials 1</h3>
+        <p class="meta">Cisco Networking Academy &amp; OpenEDG JS Institute • Emitido em: 24 de novembro de 2026</p>
+      </div>
+    </section>
+
+    <section id="contato">
+      <h2>Contato</h2>
+      <div class="card">
+        <p class="meta">Substitua os valores abaixo pelos seus dados reais antes de publicar.</p>
+        <p><strong>E-mail:</strong> <a href="mailto:felipemendonca.data@gmail.com" style="color: #f5f5f5;">seu.email@exemplo.com</a></p>
+        <p style="margin-top: 8px;"><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/seu-usuario" target="_blank" rel="noopener noreferrer" style="color: #f5f5f5;">linkedin.com/in/seu-usuario</a></p>
+        <p style="margin-top: 8px;"><strong>GitHub:</strong> <a href="https://github.com/Felipe1Mendonca" target="_blank" rel="noopener noreferrer" style="color: #f5f5f5;">github.com/seu-usuario</a></p>
+      </div>
+    </section>
+  </main>
+
+</body>
+</html>
