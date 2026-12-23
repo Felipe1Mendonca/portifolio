@@ -29,11 +29,3 @@ Paleta: fundo escuro (#000000 / #111111) com acentos em laranja institucional (#
 Estilos (styles.css): transições de foco/hover, animações de entrada (fadeUp), estados de destaque/redução em cartões e suporte a prefers-reduced-motion.
 
 Comportamento (script.js): uso de IntersectionObserver para revelar seções, alternância de aria-pressed nos interesses, atualização da barra de status e cópia do e-mail via Clipboard API com fallback.
-
-Execução Local e Deploy
-
-Mantenha todos os arquivos .html, .css, .js e a imagem Retrato Profissional de Terno e Gravata_2.png no mesmo diretório.
-
-Sirva a pasta com um servidor HTTP local (ex.: python -m http.server ou extensão Live Server) para evitar restrições de origem em testes de navegador.
-
-Para publicar no GitHub Pages, envie o conteúdo da raiz para a branch configurada e aguarde a conclusão do build.
